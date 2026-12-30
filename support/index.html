@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Timing and export support · FrameLilt</title>
+  <link rel="canonical" href="https://framelilt.maple.xin/support/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="wordmark" href="../index.html" aria-label="FrameLilt home">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>FrameLilt
+      </a>
+      <span class="stamp">Timing studio</span>
+      <nav class="primary" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="index.html" aria-current="page">Support</a>
+        <a href="../privacy/index.html">Privacy</a>
+        <a href="../delete/index.html">Deletion</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <header class="intro">
+      <p class="label">01 &nbsp; Support</p>
+      <h1>Time a sequence.</h1>
+      <p class="lead">Start with a built-in study or your own stills. Edit, save, export and delete studies offline.</p>
+      <p class="contact"><strong>Contact the FrameLilt developer</strong>For help or privacy requests, email <a class="mail" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a>. Please leave out private images, recovery files, passwords and other sensitive details.</p>
+    </header>
+    <div class="reader">
+      <nav class="rail" aria-label="On this page">
+        <p class="label">On this page</p>
+        <ol>
+          <li><a href="#timing">Six-pose exercise</a></li>
+          <li><a href="#import">Import photos</a></li>
+          <li><a href="#export">Export a cut</a></li>
+          <li><a href="#faq">Common questions</a></li>
+          <li><a href="#feedback">Feedback and email</a></li>
+        </ol>
+      </nav>
+      <div class="copy">
+        <section id="timing">
+          <h2>Try six poses at 24 fps</h2>
+          <p>Each numbered frame is one still pose. Its hold tells you how many beats it stays visible. At 24 frames per second (fps), one beat lasts 1/24 of a second. Six frames held for one beat each take 0.25 seconds. Give each two beats and the same six poses take 0.5 seconds.</p>
+          <ol class="steps">
+            <li>Open <strong>Studio menu</strong> (the top three dots) → <strong>Original studies</strong> → <strong>The little landing</strong>. This gives you 24 poses with two beats each. Change <strong>base fps</strong> from 12 to <strong>24 fps</strong>.</li>
+            <li>In the <strong>Exposure sheet</strong>, tap thumbnail 01. Under <strong>Clip &amp; decisions</strong>, tap <strong>Set in</strong>. Select 06 and tap <strong>Set out</strong>. Both endpoints count. This selects the first six frames.</li>
+            <li>Reselect 01. In <strong>Rhythm desk</strong>, turn on <strong>Conserve clip budget</strong>. Under <strong>Exchange with</strong>, choose F02 and tap <strong>Borrow 1</strong> once.</li>
+            <li>Choose <strong>B · Rehearsal</strong>. Tap <strong>Compare both cuts</strong>, then <strong>Play clip from start</strong>. Watch how long the first pose stays still.</li>
+          </ol>
+          <p class="notice"><strong>A · Original</strong> keeps six holds of two. B plays 3, 1, 2, 2, 2, 2. Both clips total 12 beats, so each loops in half a second. The full study takes 48 beats, or two seconds at 24 fps.</p>
+          <p>The hold controls edit B even while playing A. Both cuts share the frame rate. Changing the rate changes the length of a beat in both cuts. To change the total length, turn off <strong>Conserve clip budget</strong> and adjust <strong>Hold</strong>. Each cut loops at its own length.</p>
+          <h3>Change your mind?</h3>
+          <p>With the same pair selected, <strong>Return 1</strong> moves one beat back. Use <strong>Undo</strong> or <strong>Redo</strong> to step through edits. In <strong>Studio menu → Studio settings</strong>, choose <strong>Reset B to original holds</strong> and confirm <strong>Reset B</strong>. This resets every B hold and can be undone. Notes, points and decisions stay in place.</p>
+        </section>
+        <section id="import">
+          <h2>Import stills in order</h2>
+          <p>Choose <strong>Studio menu → Import photos → Choose photos in order</strong>. Select 2–60 still photos in playback order. Check the selection before tapping <strong>Create rehearsal</strong>. The first photo becomes frame 01. Each starts at two beats.</p>
+          <p>To fix the order or insert a missed image, keep the study and import a new sequence. Changing holds leaves the image order intact. A photo stored only online may need to download through Photos first.</p>
+        </section>
+        <section id="export">
+          <h2>Save the whole cut</h2>
+          <p><strong>Set in</strong> and <strong>Set out</strong> limit playback and borrowing. Tap <strong>Full</strong> to play all poses. Every export includes <strong>the entire selected cut</strong>, even in comparison view. To exclude an image, make a study without it.</p>
+          <p>Choose A or B and tap <strong>Export A</strong> or <strong>Export B</strong>. In <strong>Review export</strong>, check the study name and cut. Tap <strong>Share files…</strong> to open the system share sheet. Save both files privately. After you save or cancel, tap <strong>Done</strong> to return to the studio. Use separate folders to keep both versions.</p>
+          <p>If you change the study, cut or content during export, start again with the version you want. To stop, use the cancel button during rendering or tap <strong>Done</strong> before sharing.</p>
+          <dl>
+            <dt>Silent GIF</dt>
+            <dd>All poses in a looping 960 × 720 image. Delays use hundredths of a second and viewers may round them. The reference path and controls stay out of the GIF.</dd>
+            <dt>timing.json</dt>
+            <dd>Exact beat counts, frame rate and order, plus the title, notes, identifiers, points and decisions. The file contains no images. Read it before sending it anywhere.</dd>
+          </dl>
+        </section>
+        <section id="faq">
+          <h2>Common questions</h2>
+          <h3>Why can’t I borrow a beat?</h3>
+          <p>Pick two different poses inside the clip. The donor must keep at least one beat. The receiving pose can hold up to 24. Try another donor or extend the clip.</p>
+          <h3>Did a frame disappear?</h3>
+          <p>Tap <strong>Full</strong>, pause and check the numbered thumbnails. A single beat can pass quickly. If <strong>Export failed</strong> names a frame, check that image. A missing source stops export even outside the selected clip. If the copy is lost, keep the original study and import a new sequence from Photos.</p>
+          <h3>Why did only one file arrive?</h3>
+          <p>A destination may accept only the GIF. Check free storage and try <strong>Save to Files</strong> if available. Open the new folder and check both files. To share just the animation, send the saved GIF separately.</p>
+          <h3>What if the studio won’t save?</h3>
+          <p>Keep the app open and check free space. Use <strong>Retry saving</strong> for unsaved changes. A failed deletion needs a new confirmation. In recovery mode, first <a href="../delete/index.html#recovery">preserve the unreadable file</a>. A GIF and timing file cannot restore an editable study. For an export error, check storage and the source images, then export again.</p>
+        </section>
+        <section id="feedback">
+          <h2>Prepare feedback</h2>
+          <p>Open <strong>Studio menu → Studio settings → Write feedback…</strong>. Choose Suggestion or Issue. Enter a description. For an issue, add steps to reproduce it. Switching to Suggestion sets the steps aside. Tap <strong>Review text file</strong> to see your full description, category, any issue steps and the installed app’s version and build when available. Check the whole file for private details. Tap “Confirm export…” to choose where to save it. No images, frames or project files are attached.</p>
+          <p>For an optional local check, tap <strong>Review form</strong>, then “Check on this device”. The form requires a description of 1–500 Unicode scalars and, for issues only, steps of 1–300. Neither field can be blank. A single character can count as several scalars. The encoded form can use up to 4096 UTF-8 bytes. These limits do not restrict the text file. Neither option sends feedback to the developer. Tap “Cancel” or “Edit feedback” to return to your draft. Review it again after edits or a canceled save. Tap “Close” to choose “Keep writing” or “Discard draft”. Discarding also clears any steps you set aside.</p>
+          <p class="notice">For direct help, send a separate email to <a class="mail" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a>. Describe what you tried and what happened. Include the app version if useful. Please leave out private or original files. You can copy the address under <strong>Studio settings → Help and privacy</strong>.</p>
+          <p>Checking a draft or saving a file does not contact the developer. For <a href="../privacy/index.html#requests">privacy requests</a>, write to the same address. See <a href="../privacy/index.html#web">how website visits and email work</a>.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap foot">
+    <p>FrameLilt · 1.0.0<br>App developer · <a class="mail" href="mailto:itzhaolei@foxmail.com">itzhaolei@foxmail.com</a></p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
